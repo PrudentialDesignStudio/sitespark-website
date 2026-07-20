@@ -1,2 +1,5 @@
-# sitespark-website
-SiteSpark official website - High-end web design agency site built with Next.js
+# SiteSpark Website
+
+High-end Next.js website for SiteSpark web design agency.
+
+Built with video showcases, real client proof (Prudential), and production standards.
